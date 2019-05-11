@@ -14,16 +14,6 @@ Pizza Tuesday events take place once a month, usually 3rd / 4th Tuesday of the m
 
 ***
 
-## Teams involved
-* Partner Services
-Creating / editing events
-Arranging bookings with Pizza Express
-Manual bookings
-* Technology Partner Inspiration
-* Design Tribe
-* Marketing
-
-
 ## Current Process
 [Current Pizza Express Process Flow](https://www.lucidchart.com/documents/edit/7a716d00-66bf-4f46-b52b-ae33d806cb9e/0)
 
@@ -34,7 +24,17 @@ Manual bookings
 * Old Event Booking System
 * Sparkpost
 
+***
+
 ## New Process
+### Teams involved
+* Partner Services
+Creating / editing events
+Arranging bookings with Pizza Express
+Manual bookings
+* Technology Partner Inspiration
+* Design Tribe
+* Marketing
 
 ### Integration dependencies
 * Eagle Eye issuing voucher codes
