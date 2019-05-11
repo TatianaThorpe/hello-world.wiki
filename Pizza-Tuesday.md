@@ -12,6 +12,17 @@ Pizza Tuesday events take place once a month, usually 3rd / 4th Tuesday of the m
 * Partners don’t tend to bring guests even though they qualify to do so.
 * Import of the CSV file from Pizza Express and issuing of the vouchers to booked Partners is done manually
 
+***
+
+## Teams involved
+* Partner Services
+Creating / editing events
+Arranging bookings with Pizza Express
+Manual bookings
+* Technology Partner Inspiration
+* Design Tribe
+* Marketing
+
 
 ## Current Process
 [Current Pizza Express Process Flow](https://www.lucidchart.com/documents/edit/7a716d00-66bf-4f46-b52b-ae33d806cb9e/0)
@@ -34,6 +45,7 @@ Pizza Tuesday events take place once a month, usually 3rd / 4th Tuesday of the m
 
 ###  Code repositories
 * [Specification by Example](https://github.com/utilitywarehouse/partner-portal-sbe/tree/master/features/partner-incentives/pizza-tuesday)
+* [Designs](https://utilitywarehouse.invisionapp.com/d/main#/projects/prototypes/17242790)
 * [Eligibility Service](https://github.com/utilitywarehouse/partner-pt-eligibility-api)
 * [Event Booking API](https://github.com/utilitywarehouse/partner-event-booking-api)
 * [Event Booking UI](https://github.com/utilitywarehouse/partner-event-booking-ui)
@@ -68,7 +80,3 @@ Teams - go to
 Benefits to the company
 
 Nice to haves for the future
-
-***
-
-***
