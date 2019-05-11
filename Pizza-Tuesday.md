@@ -1,5 +1,47 @@
-Titles
-Background
+## Background
+### What is Pizza Tuesday
+Pizza Tuesday is a networking event for eligible partners that occurs once a month and gives Partners the opportunity to meet other partners and their guests, discuss their experiences of running the business, share tips and ideas. It was first introduced at Express Day 2012 and it became a permanent fixture following a positive reception by the network.
+
+Partners who successfully sign up at least a single Customer or Partner per month will be invited to sign up via the Event Booking system to attend a Pizza Express restaurant of their choice and will be entitled to a main course and drink paid for by the company.
+
+Pizza Tuesday events take place once a month, usually 3rd / 4th Tuesday of the month and eligibility to attend is based on the Partner's activity from the previous calendar month.
+
+### Reasons for change
+* Current system doesn't track no shows (in Jan19 we have seen 20% of no shows) which costs the business as all vouchers are purchased up front.
+* Current system doesn't differentiate between guests & partners.
+* Partners don’t tend to bring guests even though they qualify to do so.
+* Import of the CSV file from Pizza Express and issuing of the vouchers to booked Partners is done manually
+
+
+## Current Process
+[Current Pizza Express Process Flow](https://www.lucidchart.com/documents/edit/7a716d00-66bf-4f46-b52b-ae33d806cb9e/0)
+
+### Integration dependencies
+* CSV file of voucher codes received from Pizza Express
+* Bill
+* MSSQL
+* Old Event Booking System
+* Sparkpost
+
+## New Process
+
+### Integration dependencies
+* Eagle Eye issuing voucher codes
+* Partner events / PRM?
+* Mongo
+* PostgreSQL
+* Unicom/Sparkpost?
+
+###  Code repositories
+* [Specification by Example](https://github.com/utilitywarehouse/partner-portal-sbe/tree/master/features/partner-incentives/pizza-tuesday)
+* [Eligibility Service](https://github.com/utilitywarehouse/partner-pt-eligibility-api)
+* [Event Booking API](https://github.com/utilitywarehouse/partner-event-booking-api)
+* [Event Booking UI](https://github.com/utilitywarehouse/partner-event-booking-ui)
+* [PRM Admin API](https://github.com/utilitywarehouse/prm-event-booking-api)
+* [PRM Admin UI](https://github.com/utilitywarehouse/partner-event-booking-ui)
+
+
+
 Blurb
 Historical Process Flow
 Reasons for Change
@@ -26,3 +68,7 @@ Teams - go to
 Benefits to the company
 
 Nice to haves for the future
+
+***
+
+***
