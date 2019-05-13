@@ -49,7 +49,9 @@ Manual bookings
 
 ###  Code repositories
 * [Specification by Example](https://github.com/utilitywarehouse/partner-portal-sbe/tree/master/features/partner-incentives/pizza-tuesday)
-* [Designs](https://utilitywarehouse.invisionapp.com/d/main#/projects/prototypes/17242790)
+* [Desktop Designs](https://utilitywarehouse.invisionapp.com/d/main#/projects/prototypes/17242790)
+* [Mobile Designs](https://utilitywarehouse.invisionapp.com/share/7BRXI4OJAT9)
+* [Email Designs](https://utilitywarehouse.invisionapp.com/share/T9RSXF9MBSX)
 * [Eligibility Service](https://github.com/utilitywarehouse/partner-pt-eligibility-api)
 * [Event Booking API](https://github.com/utilitywarehouse/partner-event-booking-api)
 * [Event Booking UI](https://github.com/utilitywarehouse/partner-event-booking-ui)
