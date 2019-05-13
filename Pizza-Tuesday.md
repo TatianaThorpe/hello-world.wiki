@@ -7,10 +7,11 @@ Partners who successfully sign up at least a single Customer or Partner per mont
 Pizza Tuesday events take place once a month, usually 3rd / 4th Tuesday of the month and eligibility to attend is based on the Partner's activity from the previous calendar month.
 
 ### Reasons for change
+* Import of the CSV file from Pizza Express and issuing of the vouchers to booked Partners is done manually
+* Part of the GOOB initiative
 * Current system doesn't track no shows (in Jan19 we have seen 20% of no shows) which costs the business as all vouchers are purchased up front.
 * Current system doesn't differentiate between guests & partners.
 * Partners don’t tend to bring guests even though they qualify to do so.
-* Import of the CSV file from Pizza Express and issuing of the vouchers to booked Partners is done manually
 
 ***
 
@@ -27,6 +28,9 @@ Pizza Tuesday events take place once a month, usually 3rd / 4th Tuesday of the m
 ***
 
 ## New Process
+
+[Proposed changes](https://github.com/utilitywarehouse/partner/pull/62)
+
 ### Teams involved
 * Partner Services
 Creating / editing events
