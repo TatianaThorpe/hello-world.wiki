@@ -44,7 +44,8 @@ Pizza Tuesday events take place once a month, usually 3rd / 4th Tuesday of the m
 
 ### Contacts
 **Pizza Express**
-Tony Rich: Tony.rich@pizzaexpress.com
+Tony Rich: tony.rich@pizzaexpress.com
+
 **Internal staff with historical Pizza Tuesday knowledge**
 * Andy Weeks
 * John Byers
