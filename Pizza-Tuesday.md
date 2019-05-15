@@ -41,17 +41,15 @@ Tony Rich: Tony.rich@pizzaexpress.com
 
 ### Qualifying Criteria
 Partners must successfully gather at least one customer or Recruit one Partner during the preceding calendar month. Vouchers are issued as follows:
-* One voucher is issued to the partner if they have successfully signed up one customer or partner.
-* Two vouchers are issued if they have successfully signed up two customers and/or two partners, so that they can also invite a guest along with them.
-* Three vouchers are issued if they are in a joint position and have successfully signed up two (or more) customers and/or two (or more) partners, so that they can invite an extra guest along with them. (Max 3 vouchers) 
+* One voucher is issued to a Partner if they have successfully signed up one Customer or Partner.
+* Two vouchers are issued to Partners on a single position that have successfully signed up two or more Customers and/or two or more Partners.
+* Three vouchers are issued to Partners on a joint position that have successfully signed up three or more Customers and/or three or more Partners. (Max 3 vouchers)
 
-** (guests can be anyone: they do not have to be a Partner)
-
-Note: This does include associate Partners
+** Additional vouchers earned give the Partner an opportunity to invite guests to attend the Pizza Tuesday event with them. Guests can be anyone - they do not have to be a Partner.
 
 **The qualifying count applies to:**
-All new customer applications that you have personally gathered (excluding those accounts flagged as Home Moves, COU, Sales and CRAFS): 
-And new Partner applications (excluding those positions flagged as House positions, IRs and CFRs) 
+* All new customer applications that you have personally gathered (excluding those accounts flagged as Home Moves, COU, Sales and CRAFS)
+* All new Partner applications (excluding those positions flagged as House positions, IRs and CFRs) 
 
 
 ***
