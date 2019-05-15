@@ -24,11 +24,35 @@ Pizza Tuesday events take place once a month, usually 3rd / 4th Tuesday of the m
 ### Reasons for change
 * Import of the CSV file from Pizza Express and issuing of the vouchers to Partners who have booked is done manually
 * Part of the GOOB (Get Out Of Bill) initiative
+* Incorporation of all Partner events into the new Booking Centre
 * Current system doesn't track no shows (in Jan19 we have seen 20% of no shows) which costs the business as all vouchers are purchased up front.
 * Current system doesn't differentiate between guests & partners.
 * Partners don’t tend to bring guests even though they qualify to do so.
 * Partners don’t tend to bring guests even though they qualify to do so.
 * Popular venues book up fairly quickly so partners are unable to book on (50% missing out on what is a very popular event): this could be mitigated by sending reminders to anyone who booked Pizza Tuesday tickets and reminding them about the upcoming appointment or even prompting them to release tickets if they no longer can make the date
+
+### Contacts
+**Pizza Express**
+Tony Rich: Tony.rich@pizzaexpress.com
+**Internal staff with historical Pizza Tuesday knowledge**
+* Andy Weeks
+* John Byers
+* Shobhna Harvey
+
+### Qualifying Criteria
+Partners must successfully gather at least one customer or Recruit one Partner during the preceding calendar month. Vouchers are issued as follows:
+* One voucher is issued to the partner if they have successfully signed up one customer or partner.
+* Two vouchers are issued if they have successfully signed up two customers and/or two partners, so that they can also invite a guest along with them.
+* Three vouchers are issued if they are in a joint position and have successfully signed up two (or more) customers and/or two (or more) partners, so that they can invite an extra guest along with them. (Max 3 vouchers) 
+
+** (guests can be anyone: they do not have to be a Partner)
+
+Note: This does include associate Partners
+
+**The qualifying count applies to:**
+All new customer applications that you have personally gathered (excluding those accounts flagged as Home Moves, COU, Sales and CRAFS): 
+And new Partner applications (excluding those positions flagged as House positions, IRs and CFRs) 
+
 
 ***
 
