@@ -4,14 +4,31 @@ Pizza Tuesday is a networking event for eligible partners that occurs once a mon
 
 Partners who successfully sign up at least a single Customer or Partner per month will be invited to sign up via the Event Booking system to attend a Pizza Express restaurant of their choice and will be entitled to a main course and drink paid for by the company.
 
+### When
 Pizza Tuesday events take place once a month, usually 3rd / 4th Tuesday of the month and eligibility to attend is based on the Partner's activity from the previous calendar month.
 
+**Confirmed Dates for 2019**
+* January 22nd - live on the old booking system
+* February 26th - live on the old booking system
+* March 19th - live on the old booking system 
+* April 30th - live on the old booking system
+* May 21st - live on the old booking system 
+* June 18th -  live on the old booking system & dry run on new booking system
+* July 23th - target launch
+* August 20th
+* September 17th
+* October 15th
+* November 19th
+* There's no Pizza Tuesday in December, and anyone who qualifies in November and December can attend January's Pizza Tuesday
+
 ### Reasons for change
-* Import of the CSV file from Pizza Express and issuing of the vouchers to booked Partners is done manually
-* Part of the GOOB initiative
+* Import of the CSV file from Pizza Express and issuing of the vouchers to Partners who have booked is done manually
+* Part of the GOOB (Get Out Of Bill) initiative
 * Current system doesn't track no shows (in Jan19 we have seen 20% of no shows) which costs the business as all vouchers are purchased up front.
 * Current system doesn't differentiate between guests & partners.
 * Partners don’t tend to bring guests even though they qualify to do so.
+* Partners don’t tend to bring guests even though they qualify to do so.
+* Popular venues book up fairly quickly so partners are unable to book on (50% missing out on what is a very popular event): this could be mitigated by sending reminders to anyone who booked Pizza Tuesday tickets and reminding them about the upcoming appointment or even prompting them to release tickets if they no longer can make the date
 
 ***
 
